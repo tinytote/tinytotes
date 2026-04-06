@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiny Totes | Premium Baby Care</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="top-bar">
+            <div class="logo-section">
+                <img src="https://res-console.cloudinary.com/dtanfixbg/thumbnails/transform/v1/image/upload/Y19maWxsLGhfMjAwLHdfMjAw/v1/U2NyZWVuc2hvdF8yMDI2LTA0LTA2XzE0NDcxNV9kYXd4aXg=/template_primary" alt="Logo" class="logo-img">
+                <span class="brand-name"></span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for diapers, toys, nanny...">
+            </div>
+            <div class="user-actions">
+                <span>👤 Login / Signup</span>
+                <button class="cart-btn" onclick="toggleCart()">🛒 Cart <span id="cart-count">0</span></button>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#">Newborn</a>
+            <a href="#">Diapers & Wipes</a>
+            <a href="#">Baby Food</a>
+            <a href="#">Clothing</a>
+            <a href="#">Toys</a>
+            <a href="#">Baby Care</a>
+            <a href="#">Strollers & Gear</a>
+            <a href="#" class="active-link">Nanny Services</a>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="hero-container">
+            <div class="hero-content">
+                <h1>Love & Care, <br>for Your Little One</h1>
+                <p>Premium baby products and trusted nanny services, all in one place.</p>
+                <div class="hero-btns">
+                    <button class="btn btn-primary">Shop Now 🛍️</button>
+                    <button class="btn btn-secondary">Book a Nanny 👶</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://plus.unsplash.com/premium_vector-1768243955432-652f0effe77f?w=600" alt="Baby">
+            </div>
+        </section>
+
+        <div class="trust-badges">
+            <div class="badge">🚚 <span>Same Day Delivery</span></div>
+            <div class="badge">🛡️ <span>100% Safe & Genuine</span></div>
+            <div class="badge">🔄 <span>Easy Returns</span></div>
+            <div class="badge">🎧 <span>Expert Support</span></div>
+        </div>
+
+        <div class="layout-grid">
+            <div class="curated-section">
+                <h2>Curated for Comfort</h2>
+                <div class="cat-grid">
+                    <div class="cat-card cat-strollers"><span>Strollers</span></div>
+                    <div class="cat-card cat-toys"><span>Toys</span></div>
+                    <div class="cat-card cat-clothing"><span>Clothing</span></div>
+                </div>
+                <div class="nursery-banner">
+                    <div class="banner-content">
+                        <h3 class="banner-title">Nursery Collection</h3>
+                        <p class="banner-subtitle">Peaceful & stylish spaces for your baby.</p>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="nanny-sidebar">
+                <div class="sidebar-card">
+                    <h3>🛡️ Hire Trusted Nannies</h3>
+                    <p class="sidebar-desc">Verified & experienced caregivers for your child.</p>
+                    <ul class="nanny-list">
+                        <li>
+                            <div class="n-txt"><strong>Full-time Nanny</strong><span>Dedicated care</span></div>
+                            <span class="arrow">›</span>
+                        </li>
+                        <li>
+                            <div class="n-txt"><strong>Part-time Nanny</strong><span>Flexible hours</span></div>
+                            <span class="arrow">›</span>
+                        </li>
+                        <li>
+                            <div class="n-txt"><strong>Night Care</strong><span>Overnight support</span></div>
+                            <span class="arrow">›</span>
+                        </li>
+                    </ul>
+                    <button class="btn btn-primary full-width">Book a Nanny Now <span class="arrow">›</span></button>
+                </div>
+            </aside>
+        </div>
+
+        <section class="products-section">
+            <div class="section-header">
+                <h2>Featured Deals</h2>
+                <a href="#" class="view-all">View All →</a>
+            </div>
+            <div class="product-grid">
+                </div>
+        </section>
+    </main>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; padding: 20px;">
+            <h2 style="margin:0;">Your Cart</h2>
+            <button onclick="toggleCart()" style="background:none; border:none; font-size:30px; cursor:pointer; color: #8b5cf6;">&times;</button>
+        </div>
+        <div id="cart-items"></div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-left">
+                <div class="footer-logo-box">
+                    <img src="https://res-console.cloudinary.com/dtanfixbg/thumbnails/transform/v1/image/upload/Y19maWxsLGhfMjAwLHdfMjAw/v1/U2NyZWVuc2hvdF8yMDI2LTA0LTA2XzE0NDcxNV9kYXd4aXg=/template_primary" alt="Footer Logo" class="footer-logo-img">
+                    <span class="footer-brand-name"></span>
+                </div>
+                <p class="footer-tagline">Tiny Treasures for Your Little One.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Returns</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <div class="social-row">
+                        <a href="#" class="social-circle"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-circle"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Tiny Totes. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
